@@ -1,0 +1,10 @@
+﻿horizon_name,issue_regime,adaptive_model,adaptive_sMAPE,best_base_model,best_base_sMAPE,sMAPE_gain_abs,sMAPE_gain_pct,horizon_label,issue_regime_label
+1m,peak,AdaptiveRegimeBest,4.624670119216169,CatBoost,4.624670119216169,0.0,0.0,1 month,Peak
+1m,stable,AdaptiveLeadRegimeWeighted,4.836902080408008,LightGBM,5.722005145861706,0.8851030654536984,15.468407365796002,1 month,Stable
+1m,transition,AdaptiveLeadRegimeBest,4.656888633426952,XGBoost,4.656888633426952,0.0,0.0,1 month,Transition
+24h,peak,AdaptiveLeadRegimeWeighted,2.4924075252835327,CatBoost,2.2757807195491813,-0.21662680573435145,-9.518790798845679,24 hours,Peak
+24h,stable,AdaptiveLeadRegimeWeighted,1.6138041863589094,LightGBM,1.6998861836708388,0.08608199731192934,5.063985938519636,24 hours,Stable
+24h,transition,AdaptiveLeadRegimeWeighted,1.7897145648948831,XGBoost,1.819669947785675,0.029955382890791915,1.6461986926389647,24 hours,Transition
+7d,peak,AdaptiveLeadRegimeWeighted,3.428502841850537,XGBoost,2.8784571252212396,-0.5500457166292976,-19.109046711509407,7 days,Peak
+7d,stable,AdaptiveLeadRegimeWeighted,2.9639953197251416,LightGBM,3.459273484495838,0.4952781647706965,14.317404130968253,7 days,Stable
+7d,transition,AdaptiveLeadRegimeWeighted,3.3164932606641684,XGBoost,3.3955868648306486,0.07909360416648026,2.3293058700892626,7 days,Transition

@@ -1,0 +1,22 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+.env.*
+!.env.example
+
+# Input data, working documents, and generated runs
+/data/*
+!/data/README.md
+/.local/
+/outputs/
+catboost_info/
+*.docx
+*.pptx
+~$*
+.DS_Store
+Thumbs.db

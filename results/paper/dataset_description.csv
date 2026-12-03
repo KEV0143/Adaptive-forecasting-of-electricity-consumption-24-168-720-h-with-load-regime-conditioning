@@ -1,0 +1,2 @@
+﻿rows,start,end,load_min,load_mean,load_max,temp_min,temp_mean,temp_max,missing_load_rows,missing_temp_rows
+97176,2012-01-01,2023-01-31 23:00:00,2293.7591096540086,4681.339152342085,7755.181041559999,-29.9,6.836479686342307,34.4,0,0

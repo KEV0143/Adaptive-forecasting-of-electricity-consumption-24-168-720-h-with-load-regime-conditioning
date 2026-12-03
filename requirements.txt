@@ -1,0 +1,12 @@
+numpy>=2.0
+pandas>=2.2
+openpyxl>=3.1
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+scipy>=1.11
+xgboost>=2.0
+catboost>=1.2
+lightgbm>=4.0
+statsmodels>=0.14
+holidays>=0.58

@@ -1,0 +1,196 @@
+﻿model,feature,feature_label,raw_importance,normalized_importance
+CatBoost,load_lag_1,Load lag (1h),51.24297203189887,51.24297203189888
+CatBoost,load_lag_24,Load lag (24h),10.857328156607739,10.85732815660774
+CatBoost,load_lag_168,Load lag (168h),8.10042202383185,8.100422023831852
+CatBoost,diff_last_1,Recent load change (1h),6.780300326442195,6.7803003264421955
+CatBoost,hour_cos,Hour of day (cos),5.022986980739334,5.022986980739335
+CatBoost,regime_deviation_z_prev,Previous regime deviation z,2.055303434171616,2.055303434171616
+CatBoost,regime_level_ratio_prev,Previous regime level ratio,1.8893432450902319,1.889343245090232
+CatBoost,regime_ramp_rate_prev,Previous regime ramp rate,1.7196038088811993,1.7196038088811996
+CatBoost,load_roll_max_24,Load rolling max (24h),1.6157812974023367,1.615781297402337
+CatBoost,load_lag_48,Load lag (48h),1.4470184495353897,1.44701844953539
+CatBoost,load_lag_336,Load lag (336h),1.3796801353251065,1.3796801353251067
+CatBoost,load_lag_25,Load lag (25h),0.8651622748433081,0.8651622748433082
+CatBoost,load_lag_8760,Load lag (8760h),0.8387082665487964,0.8387082665487966
+CatBoost,load_lag_2,Load lag (2h),0.7457083608976882,0.7457083608976883
+CatBoost,hour_sin,Hour of day (sin),0.6175003786575595,0.6175003786575596
+CatBoost,load_lag_72,Load lag (72h),0.6111172092891549,0.611117209289155
+CatBoost,temperature_now,Temperature now,0.46442029687864356,0.46442029687864367
+CatBoost,load_lag_169,Load lag (169h),0.32779802987405215,0.3277980298740522
+CatBoost,load_lag_12,Load lag (12h),0.299058156822227,0.299058156822227
+CatBoost,dow_sin,Day of week (sin),0.29379947389119854,0.29379947389119854
+CatBoost,load_roll_min_24,Load rolling min (24h),0.2755767920895654,0.2755767920895655
+CatBoost,load_roll_mean_24,Load rolling mean (24h),0.27225954557680426,0.2722595455768043
+CatBoost,doy_cos,Day of year (cos),0.267129886100232,0.26712988610023203
+CatBoost,diff_last_24,Recent load change (24h),0.2628353840933527,0.2628353840933528
+CatBoost,load_ratio_1_24,Load ratio (1h / 24h),0.2366438241872279,0.23664382418722793
+CatBoost,load_roll_max_168,Load rolling max (168h),0.22792112805801068,0.2279211280580107
+CatBoost,load_lag_3,Load lag (3h),0.1386653997966289,0.1386653997966289
+CatBoost,month_cos,Month (cos),0.13522126116987307,0.1352212611698731
+CatBoost,load_lag_6,Load lag (6h),0.13274123178681718,0.13274123178681718
+CatBoost,load_roll_min_1440,Load rolling min (1440h),0.12301254932894944,0.12301254932894946
+CatBoost,is_weekend,Weekend flag,0.09633806373369154,0.09633806373369155
+CatBoost,heating_degree_now,Heating degree,0.09496879914816422,0.09496879914816424
+CatBoost,load_roll_min_168,Load rolling min (168h),0.08280917466776007,0.08280917466776008
+CatBoost,load_roll_mean_168,Load rolling mean (168h),0.055118520088641036,0.05511852008864104
+CatBoost,is_holiday,Holiday flag,0.052630247381201915,0.05263024738120192
+CatBoost,temperature_roll_mean_24,Temperature rolling mean (24h),0.05046630484099859,0.050466304840998594
+CatBoost,doy_sin,Day of year (sin),0.04766942022170588,0.04766942022170589
+CatBoost,dow_cos,Day of week (cos),0.0472423414805007,0.04724234148050071
+CatBoost,heating_degree_lag_24,Heating degree lag (24h),0.03734493228635116,0.03734493228635117
+CatBoost,load_roll_max_720,Load rolling max (720h),0.019556680733318454,0.019556680733318454
+CatBoost,month_sin,Month (sin),0.017631334443350306,0.01763133444335031
+CatBoost,regime_volatility_24_prev,Previous regime volatility 24,0.014903635031236378,0.01490363503123638
+CatBoost,diff_24_168,Load change (24h vs 168h),0.012366907015327064,0.012366907015327068
+CatBoost,load_roll_std_168,Load rolling std (168h),0.011913771245050728,0.01191377124505073
+CatBoost,cooling_degree_now,Cooling degree,0.011298059367313828,0.01129805936731383
+CatBoost,regime_curvature_prev,Previous regime curvature,0.010680779449564705,0.010680779449564706
+CatBoost,temperature_lag_1,Temperature lag (1h),0.010013158769814618,0.01001315876981462
+CatBoost,load_roll_std_1440,Load rolling std (1440h),0.009834978216040208,0.00983497821604021
+CatBoost,load_ratio_24_168,Load ratio (24h / 168h),0.009697676034783293,0.009697676034783295
+CatBoost,temperature_change_24,Temperature change (24h),0.009307065202682112,0.009307065202682114
+CatBoost,load_roll_max_1440,Load rolling max (1440h),0.008214711383789226,0.008214711383789226
+CatBoost,load_roll_std_720,Load rolling std (720h),0.007536548960927618,0.00753654896092762
+CatBoost,load_roll_mean_720,Load rolling mean (720h),0.006923773892154505,0.006923773892154506
+CatBoost,load_roll_min_720,Load rolling min (720h),0.0068358183346398415,0.006835818334639842
+CatBoost,load_roll_std_24,Load rolling std (24h),0.005894323737796905,0.005894323737796906
+CatBoost,is_preholiday,Pre-holiday flag,0.0044612459687249665,0.004461245968724967
+CatBoost,temperature_anomaly_24,Temperature anomaly (24h),0.0029795363458938375,0.002979536345893838
+CatBoost,load_lag_1440,Load lag (1440h),0.002553575040990993,0.0025535750409909934
+CatBoost,is_postholiday,Post-holiday flag,0.0021631700311240676,0.002163170031124068
+CatBoost,load_roll_mean_1440,Load rolling mean (1440h),0.001175753626909497,0.0011757536269094973
+CatBoost,is_new_year_period,New Year holiday period,0.0011241123497904109,0.001124112349790411
+CatBoost,load_lag_720,Load lag (720h),0.0009914656883665835,0.0009914656883665835
+CatBoost,cooling_degree_lag_24,Cooling degree lag (24h),0.0008010688352704333,0.0008010688352704335
+CatBoost,temperature_lag_24,Temperature lag (24h),0.00045574559132118117,0.0004557455913211812
+CatBoost,is_may_holiday_period,May holiday period,7.796103882749735e-05,7.796103882749736e-05
+LightGBM,load_lag_1,Load lag (1h),6318.0,4.178571428571429
+LightGBM,diff_last_1,Recent load change (1h),6224.0,4.116402116402116
+LightGBM,load_lag_24,Load lag (24h),6074.0,4.017195767195767
+LightGBM,load_lag_168,Load lag (168h),5614.0,3.7129629629629632
+LightGBM,regime_deviation_z_prev,Previous regime deviation z,4713.0,3.117063492063492
+LightGBM,regime_ramp_rate_prev,Previous regime ramp rate,4674.0,3.0912698412698414
+LightGBM,regime_level_ratio_prev,Previous regime level ratio,4672.0,3.0899470899470898
+LightGBM,diff_last_24,Recent load change (24h),4138.0,2.7367724867724865
+LightGBM,load_lag_12,Load lag (12h),3924.0,2.5952380952380953
+LightGBM,temperature_change_24,Temperature change (24h),3741.0,2.4742063492063493
+LightGBM,load_lag_6,Load lag (6h),3573.0,2.363095238095238
+LightGBM,temperature_anomaly_24,Temperature anomaly (24h),3458.0,2.287037037037037
+LightGBM,hour_sin,Hour of day (sin),3405.0,2.251984126984127
+LightGBM,load_lag_25,Load lag (25h),3347.0,2.2136243386243386
+LightGBM,load_lag_1440,Load lag (1440h),3333.0,2.204365079365079
+LightGBM,load_ratio_1_24,Load ratio (1h / 24h),3112.0,2.058201058201058
+LightGBM,hour_cos,Hour of day (cos),3089.0,2.042989417989418
+LightGBM,load_lag_8760,Load lag (8760h),3017.0,1.9953703703703702
+LightGBM,load_roll_std_24,Load rolling std (24h),2948.0,1.9497354497354495
+LightGBM,regime_curvature_prev,Previous regime curvature,2886.0,1.9087301587301586
+LightGBM,load_lag_336,Load lag (336h),2849.0,1.884259259259259
+LightGBM,diff_24_168,Load change (24h vs 168h),2845.0,1.8816137566137567
+LightGBM,load_roll_std_168,Load rolling std (168h),2720.0,1.7989417989417988
+LightGBM,load_lag_72,Load lag (72h),2696.0,1.7830687830687832
+LightGBM,regime_volatility_24_prev,Previous regime volatility 24,2669.0,1.7652116402116402
+LightGBM,load_lag_169,Load lag (169h),2648.0,1.7513227513227512
+LightGBM,load_lag_720,Load lag (720h),2647.0,1.7506613756613756
+LightGBM,doy_sin,Day of year (sin),2620.0,1.7328042328042328
+LightGBM,load_lag_2,Load lag (2h),2520.0,1.6666666666666667
+LightGBM,load_lag_3,Load lag (3h),2517.0,1.6646825396825395
+LightGBM,load_ratio_24_168,Load ratio (24h / 168h),2461.0,1.6276455026455028
+LightGBM,load_lag_48,Load lag (48h),2412.0,1.5952380952380953
+LightGBM,load_roll_std_720,Load rolling std (720h),2337.0,1.5456349206349207
+LightGBM,doy_cos,Day of year (cos),2225.0,1.4715608465608465
+LightGBM,temperature_roll_mean_24,Temperature rolling mean (24h),2175.0,1.4384920634920635
+LightGBM,load_roll_std_1440,Load rolling std (1440h),2168.0,1.4338624338624337
+LightGBM,load_roll_mean_24,Load rolling mean (24h),2042.0,1.3505291005291005
+LightGBM,temperature_now,Temperature now,1909.0,1.2625661375661374
+LightGBM,load_roll_min_24,Load rolling min (24h),1877.0,1.2414021164021163
+LightGBM,load_roll_max_24,Load rolling max (24h),1707.0,1.128968253968254
+LightGBM,temperature_lag_1,Temperature lag (1h),1698.0,1.123015873015873
+LightGBM,dow_sin,Day of week (sin),1691.0,1.1183862433862433
+LightGBM,temperature_lag_24,Temperature lag (24h),1509.0,0.998015873015873
+LightGBM,load_roll_max_168,Load rolling max (168h),1464.0,0.9682539682539684
+LightGBM,load_roll_mean_168,Load rolling mean (168h),1381.0,0.9133597883597885
+LightGBM,load_roll_mean_1440,Load rolling mean (1440h),1316.0,0.8703703703703703
+LightGBM,load_roll_min_168,Load rolling min (168h),1274.0,0.8425925925925926
+LightGBM,load_roll_mean_720,Load rolling mean (720h),1191.0,0.7876984126984127
+LightGBM,heating_degree_now,Heating degree,1171.0,0.7744708994708994
+LightGBM,load_roll_min_720,Load rolling min (720h),1133.0,0.7493386243386244
+LightGBM,load_roll_max_1440,Load rolling max (1440h),1125.0,0.744047619047619
+LightGBM,load_roll_max_720,Load rolling max (720h),1090.0,0.7208994708994709
+LightGBM,load_roll_min_1440,Load rolling min (1440h),1076.0,0.7116402116402116
+LightGBM,dow_cos,Day of week (cos),890.0,0.5886243386243386
+LightGBM,heating_degree_lag_24,Heating degree lag (24h),806.0,0.533068783068783
+LightGBM,cooling_degree_now,Cooling degree,526.0,0.3478835978835979
+LightGBM,cooling_degree_lag_24,Cooling degree lag (24h),446.0,0.29497354497354494
+LightGBM,month_cos,Month (cos),293.0,0.19378306878306878
+LightGBM,month_sin,Month (sin),256.0,0.16931216931216933
+LightGBM,is_holiday,Holiday flag,240.0,0.15873015873015872
+LightGBM,is_preholiday,Pre-holiday flag,150.0,0.0992063492063492
+LightGBM,is_postholiday,Post-holiday flag,91.0,0.06018518518518519
+LightGBM,is_weekend,Weekend flag,38.0,0.02513227513227513
+LightGBM,is_may_holiday_period,May holiday period,22.0,0.01455026455026455
+LightGBM,is_new_year_period,New Year holiday period,19.0,0.012566137566137565
+XGBoost,load_lag_1,Load lag (1h),0.5869383811950684,58.69383710738916
+XGBoost,load_lag_24,Load lag (24h),0.2825581133365631,28.255810846412555
+XGBoost,load_lag_168,Load lag (168h),0.07282063364982605,7.282063239410565
+XGBoost,hour_cos,Hour of day (cos),0.011370561085641384,1.137056088956721
+XGBoost,regime_level_ratio_prev,Previous regime level ratio,0.007865331135690212,0.786533100006029
+XGBoost,regime_deviation_z_prev,Previous regime deviation z,0.006808835547417402,0.6808835430005711
+XGBoost,load_lag_2,Load lag (2h),0.0066280788742005825,0.6628078759905863
+XGBoost,diff_last_1,Recent load change (1h),0.0038772434927523136,0.3877243425893052
+XGBoost,load_lag_12,Load lag (12h),0.0023233075626194477,0.23233075225562874
+XGBoost,load_lag_72,Load lag (72h),0.0017751699779182673,0.1775169947307202
+XGBoost,hour_sin,Hour of day (sin),0.0017592062940821052,0.1759206263746318
+XGBoost,load_ratio_1_24,Load ratio (1h / 24h),0.0015588034875690937,0.15588034606890563
+XGBoost,load_roll_mean_24,Load rolling mean (24h),0.0014673476107418537,0.14673475854388832
+XGBoost,load_roll_max_24,Load rolling max (24h),0.0014639009023085237,0.14639008770649883
+XGBoost,is_weekend,Weekend flag,0.0013828970259055495,0.13828970020588466
+XGBoost,dow_sin,Day of week (sin),0.0012707884889096022,0.1270788466996101
+XGBoost,dow_cos,Day of week (cos),0.0010542381787672639,0.10542381605879603
+XGBoost,load_lag_48,Load lag (48h),0.0007483475492335856,0.0748347536329066
+XGBoost,is_holiday,Holiday flag,0.0006955213029868901,0.06955212909933073
+XGBoost,load_roll_min_24,Load rolling min (24h),0.000504122581332922,0.05041225726398225
+XGBoost,is_new_year_period,New Year holiday period,0.00044732322567142546,0.04473232179577752
+XGBoost,load_ratio_24_168,Load ratio (24h / 168h),0.0003292808833066374,0.03292808776285115
+XGBoost,load_lag_25,Load lag (25h),0.0003272110770922154,0.03272110714497813
+XGBoost,regime_ramp_rate_prev,Previous regime ramp rate,0.0003099531459156424,0.030995314057080437
+XGBoost,heating_degree_now,Heating degree,0.0002853395417332649,0.028533953681286434
+XGBoost,load_lag_6,Load lag (6h),0.0002396631898591295,0.02396631857263728
+XGBoost,month_cos,Month (cos),0.0002131401706719771,0.02131401669965839
+XGBoost,diff_last_24,Recent load change (24h),0.00020239321747794747,0.020239321398787494
+XGBoost,diff_24_168,Load change (24h vs 168h),0.00019810162484645844,0.01981016214303902
+XGBoost,doy_cos,Day of year (cos),0.00016313102969434112,0.016313102688130653
+XGBoost,load_lag_8760,Load lag (8760h),0.00014341565838549286,0.01434156559124305
+XGBoost,load_roll_min_168,Load rolling min (168h),0.00014296812878455967,0.01429681263192145
+XGBoost,load_lag_169,Load lag (169h),0.00014079446555115283,0.014079446312329037
+XGBoost,load_roll_max_168,Load rolling max (168h),0.00013630148896481842,0.01363014866144329
+XGBoost,temperature_now,Temperature now,0.00013274756202008575,0.013274755973098422
+XGBoost,load_lag_3,Load lag (3h),0.00013245562149677426,0.013245561921270698
+XGBoost,is_preholiday,Pre-holiday flag,0.00011276191798970103,0.011276191604523235
+XGBoost,doy_sin,Day of year (sin),0.00010648637544363737,0.010648637360738426
+XGBoost,load_lag_336,Load lag (336h),0.00010587702126940712,0.010587701944366174
+XGBoost,cooling_degree_now,Cooling degree,0.00010186312283622101,0.010186312107969135
+XGBoost,is_postholiday,Post-holiday flag,9.543303895043209e-05,0.009543303730478292
+XGBoost,month_sin,Month (sin),7.977301720529795e-05,0.00797730158296905
+XGBoost,load_roll_mean_168,Load rolling mean (168h),7.200746040325612e-05,0.007200745916155809
+XGBoost,load_roll_min_720,Load rolling min (720h),6.506129284389317e-05,0.006506129172197498
+XGBoost,temperature_roll_mean_24,Temperature rolling mean (24h),6.312637560768053e-05,0.006312637451912809
+XGBoost,regime_volatility_24_prev,Previous regime volatility 24,6.300571840256453e-05,0.006300571731609271
+XGBoost,temperature_lag_1,Temperature lag (1h),6.147188105387613e-05,0.006147187999385384
+XGBoost,regime_curvature_prev,Previous regime curvature,5.7562287111068144e-05,0.005756228611846295
+XGBoost,load_roll_min_1440,Load rolling min (1440h),4.466971950023435e-05,0.004466971872994885
+XGBoost,heating_degree_lag_24,Heating degree lag (24h),4.460435957298614e-05,0.004460435880382771
+XGBoost,load_roll_std_24,Load rolling std (24h),4.4509622966870666e-05,0.004450962219934587
+XGBoost,load_roll_max_1440,Load rolling max (1440h),4.10091488447506e-05,0.004100914813758805
+XGBoost,load_roll_mean_720,Load rolling mean (720h),3.973870479967445e-05,0.0039738704114419465
+XGBoost,load_roll_max_720,Load rolling max (720h),3.837498297798447e-05,0.003837498231624553
+XGBoost,is_may_holiday_period,May holiday period,3.80285746359732e-05,0.003802857398020773
+XGBoost,load_roll_mean_1440,Load rolling mean (1440h),3.664979522000067e-05,0.0036649794588010896
+XGBoost,temperature_change_24,Temperature change (24h),3.464091423666105e-05,0.0034640913639312453
+XGBoost,load_lag_720,Load lag (720h),3.442641900619492e-05,0.003442641841254509
+XGBoost,cooling_degree_lag_24,Cooling degree lag (24h),3.253681643400341e-05,0.003253681587293792
+XGBoost,temperature_lag_24,Temperature lag (24h),3.203740925528109e-05,0.003203740870282739
+XGBoost,load_roll_std_168,Load rolling std (168h),3.063902477151714e-05,0.003063902424317721
+XGBoost,load_roll_std_720,Load rolling std (720h),3.0396950023714453e-05,0.0030396949499548864
+XGBoost,load_lag_1440,Load lag (1440h),2.8496322556748055e-05,0.002849632206535692
+XGBoost,temperature_anomaly_24,Temperature anomaly (24h),2.5615185222704895e-05,0.002561518478099615
+XGBoost,load_roll_std_1440,Load rolling std (1440h),2.4164473870769143e-05,0.002416447345407649

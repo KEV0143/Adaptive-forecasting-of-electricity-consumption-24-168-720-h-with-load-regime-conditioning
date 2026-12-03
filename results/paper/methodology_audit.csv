@@ -1,0 +1,9 @@
+﻿check,status,passed,details
+future_slice_hides_realized_temperature,PASS,True,Forecast horizon does not expose actual future temperature values.
+future_slice_excludes_future_load,PASS,True,Forecast horizon contains timestamps only plus placeholder exogenous fields.
+raw_series_has_no_missing_load_rows,PASS,True,Original dataset missing load rows: 0.
+raw_series_has_no_missing_temperature_rows,PASS,True,Original dataset missing temperature rows: 0.
+feature_frame_is_causal_before_cutoff,PASS,True,Features up to 2022-01-07 23:00:00 remain invariant when future values are perturbed.
+regime_labels_are_causal_before_cutoff,PASS,True,Regime labels up to 2022-01-07 23:00:00 do not depend on later observations.
+forecast_is_invariant_to_future_perturbation,PASS,True,Changing observations after the forecast issue time does not alter generated predictions.
+issue_regime_is_invariant_to_future_perturbation,PASS,True,Regime used for adaptive selection at issue time is unaffected by later data.

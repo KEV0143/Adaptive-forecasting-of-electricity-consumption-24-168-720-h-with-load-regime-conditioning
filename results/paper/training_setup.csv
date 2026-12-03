@@ -1,0 +1,7 @@
+﻿model,training_type,max_epochs_or_iterations,early_stopping,notes
+SeasonalNaive,Analytical baseline,,No,Repeats the seasonal pattern with weekly seasonality.
+ETS,Statistical exponential smoothing,,No,Refit analytically on the recent history window for each forecast.
+XGBoost,Gradient boosting,900.0,No,Uses GPU automatically when available; chronological early stopping was tested and disabled because it reduced holdout quality.
+LightGBM,Gradient boosting,1200.0,No,Uses GPU automatically when available; chronological early stopping was tested and disabled because it reduced holdout quality.
+CatBoost,Gradient boosting,1200.0,No,Uses GPU automatically when available; chronological early stopping was tested and disabled because it reduced holdout quality.
+TorchMLP,Feed-forward neural network,120.0,"Yes, patience 12 epochs","Optional model, enabled only when --include-torch is requested; uses CUDA mixed precision when available."
